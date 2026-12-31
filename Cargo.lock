@@ -303,9 +303,9 @@ checksum = "a2c754d6c33795a1c324727428e5a7dedb5b06195f9890bdbcba760d3e246563"
 
 [[package]]
 name = "window-machines"
-version = "0.5.1"
+version = "0.5.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f48c364f7049c9a0a40e3c9acf7a46042c1443f3222aad8f8e7854e694820ad0"
+checksum = "e1658e7cc1e9aa3d8e003aa4a2777bf917c14e41a26ece3678c6dc7d8f1c7ecf"
 
 [[package]]
 name = "windows-link"
