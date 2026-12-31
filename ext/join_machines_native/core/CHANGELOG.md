@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.7.2](https://github.com/seuros/join_machines/compare/join-machines-v0.7.1...join-machines-v0.7.2) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** require magnus 0.10 and matryona-machines 0.8 ([f3a96fd](https://github.com/seuros/join_machines/commit/f3a96fd1c0d4f73402dfeb0bd05c0bb93de31c02))
+
 ## [0.7.1](https://github.com/seuros/join_machines/compare/join-machines-v0.7.0...join-machines-v0.7.1) (2026-11-16)
 
 

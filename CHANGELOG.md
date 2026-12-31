@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.6.3](https://github.com/seuros/join_machines/compare/join_machines/v0.6.2...join_machines/v0.6.3) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** raise the window-machines floor to 0.5.2 ([85bd63f](https://github.com/seuros/join_machines/commit/85bd63f5628d4d25aa117838167b11baceb5c86c))
+* **deps:** require magnus 0.10 and matryona-machines 0.8 ([f3a96fd](https://github.com/seuros/join_machines/commit/f3a96fd1c0d4f73402dfeb0bd05c0bb93de31c02))
+
 ## [0.6.2](https://github.com/seuros/join_machines/compare/join_machines/v0.6.1...join_machines/v0.6.2) (2026-11-16)
 
 
